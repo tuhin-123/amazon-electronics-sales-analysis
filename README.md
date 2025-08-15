@@ -66,6 +66,8 @@ Product Performance: Highlighted high-rated, frequently reviewed products.
 
 
 📜 How to Run
+*** Dawnload electronic.csv file from
+https://www.kaggle.com/datasets/edusanketdk/electronics
 1️⃣ Clone the repository
 bashgit clone https://github.com/tuhin-123/amazon-electronics-sales-analysis.git
 cd amazon-electronics-sales-analysis
